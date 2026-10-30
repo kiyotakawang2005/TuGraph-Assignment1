@@ -1,0 +1,3 @@
+# Preserve original CSV byte content, including encoding and line endings.
+*.csv -text
+*.jpg binary

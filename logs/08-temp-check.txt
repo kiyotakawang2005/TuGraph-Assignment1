@@ -1,0 +1,109 @@
+MATCH (n) WHERE n.id=2000000001 OR n.id=2000000002 RETURN count(n) AS occupied
+
+- img "arrow-left":
+- combobox
+- generic "assignment1"
+- tablist:
+  - tab "语句查询" [selected]
+  - tab "路径查询"
+  - tab "点查询"
+- tabpanel "语句查询"
+- img "question-circle":
+- button "前往图构建":
+  - generic: 前往图构建
+- button "前往图分析":
+  - generic: 前往图分析
+- text: 语句查询
+- img "plus-square":
+- combobox "请输入搜索关键字"
+- img "mac-command":
+- generic: 语句0
+- combobox
+- generic: Cypher
+- button "执行":
+  - generic: 执行
+- separator
+- button "save 保存" [disabled]:
+  - img "save":
+  - generic: 保存
+- button "appstore-add 收藏":
+  - img "appstore-add":
+  - generic: 收藏
+- button "download 下载":
+  - img "download":
+  - generic: 下载
+- text: 查看图模型
+- switch [checked]
+- code:
+  - generic: "1"
+  - generic: MATCH (n) WHERE n.id=2000000001 OR n.id=2000000002 RETURN count(n) AS occupied
+  - textbox "编辑器内容;按 Alt+F1 可打开辅助功能选项。": MATCH (n) WHERE n.id=2000000001 OR n.id=2000000002 RETURN count(n) AS occupied
+- generic: 列表
+- generic: 图谱
+- radio "点" [checked]
+- generic "点"
+- radio "边"
+- generic "边"
+- textbox "请输入点或边名称"
+- button "person":
+  - generic: person
+- button "movie":
+  - generic: movie
+- text: 执行结果1
+- generic: 成功
+- text: 执行结果2
+- generic: 成功
+- text: 执行结果3
+- generic: 成功
+- text: 执行结果4
+- generic: 成功
+- text: 执行结果5
+- generic: 成功
+- text: 执行结果6
+- generic: 成功
+- text: 执行结果7
+- generic: 成功
+- text: 执行结果8
+- generic: 成功
+- text: 执行结果9
+- generic: 成功
+- text: 执行结果10
+- generic: 成功
+- text: 执行结果11
+- generic: 成功
+- text: 执行结果12
+- generic: 成功
+- text: 执行结果13
+- generic: 成功
+- text: 执行结果14
+- generic: 成功
+- text: 执行结果15
+- generic: 成功
+- tablist:
+  - tab "表格文本" [active] [selected]:
+    - generic: 表格文本
+  - tab "点边视图":
+    - generic: 点边视图
+- tabpanel "表格文本":
+  - generic: MATCH (n) WHERE n.id=2000000001 OR n.id=2000000002 RETURN count(n) AS occupied
+  - table:
+    - rowgroup:
+      - row "occupied":
+        - columnheader "occupied"
+    - rowgroup:
+      - row "0":
+        - cell "0":
+          - generic: "0"
+  - list:
+    - listitem "Previous Page":
+      - button "left" [disabled]:
+        - img "left":
+    - listitem "1":
+      - generic: "1"
+    - listitem "Next Page":
+      - button "right" [disabled]:
+        - img "right":
+- alert
+- alert
+- complementary
+- complementary

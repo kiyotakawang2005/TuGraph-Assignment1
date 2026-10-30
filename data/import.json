@@ -1,0 +1,125 @@
+{
+  "schema": [
+    {
+      "label": "person",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT32",
+          "optional": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "optional": false
+        },
+        {
+          "name": "born",
+          "type": "INT32",
+          "optional": true
+        },
+        {
+          "name": "poster_image",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "movie",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT32",
+          "optional": false
+        },
+        {
+          "name": "title",
+          "type": "STRING",
+          "optional": false
+        },
+        {
+          "name": "tagline",
+          "type": "STRING",
+          "optional": false
+        },
+        {
+          "name": "summary",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "poster_image",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "duration",
+          "type": "INT32",
+          "optional": false
+        },
+        {
+          "name": "rated",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "produce",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "person",
+          "movie"
+        ]
+      ],
+      "properties": []
+    }
+  ],
+  "files": [
+    {
+      "path": "/workspace/data/person.csv",
+      "format": "CSV",
+      "label": "person",
+      "header": 0,
+      "columns": [
+        "id",
+        "name",
+        "born",
+        "poster_image"
+      ]
+    },
+    {
+      "path": "/workspace/data/movie.csv",
+      "format": "CSV",
+      "label": "movie",
+      "header": 0,
+      "columns": [
+        "id",
+        "title",
+        "tagline",
+        "summary",
+        "poster_image",
+        "duration",
+        "rated"
+      ]
+    },
+    {
+      "path": "/workspace/data/produce.csv",
+      "format": "CSV",
+      "label": "produce",
+      "header": 0,
+      "SRC_ID": "person",
+      "DST_ID": "movie",
+      "columns": [
+        "SRC_ID",
+        "DST_ID"
+      ]
+    }
+  ]
+}

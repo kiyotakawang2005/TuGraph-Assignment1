@@ -1,0 +1,64 @@
+{
+  "person": {
+    "sha256": "a85ef45f353d6c2457355589a74df469e27e1e358a5f7f50423f571698155445",
+    "encoding": "gb18030",
+    "bom": false,
+    "rows": 665,
+    "widths": [
+      4
+    ],
+    "metadata": [
+      [
+        "LABEL=person"
+      ],
+      [
+        "id:INT32:ID",
+        "name:STRING",
+        "born:INT32:OPTIONAL",
+        "poster_image:STRING:OPTIONAL"
+      ]
+    ],
+    "unique_ids": 665,
+    "issues": []
+  },
+  "movie": {
+    "sha256": "4bb6b61ed1c84f5291bd6a39eb900ec1a5f07445a12764f2d0c8963451288174",
+    "encoding": "utf-8-sig",
+    "bom": false,
+    "rows": 54,
+    "widths": [
+      7
+    ],
+    "metadata": [
+      [
+        "LABEL=movie"
+      ],
+      [
+        "id:INT32:ID",
+        "title:STRING",
+        "tagline:STRING",
+        "summary:STRING:OPTIONAL",
+        "poster_image:STRING:OPTIONAL",
+        "duration:INT32",
+        "rated:STRING:OPTIONAL"
+      ]
+    ],
+    "unique_ids": 54,
+    "issues": []
+  },
+  "produce": {
+    "sha256": "d95cdd06e6a91c3a79c467558f070e5abe304553dbc7af2701c96e49fd9c11d5",
+    "encoding": "utf-8-sig",
+    "bom": false,
+    "rows": 60,
+    "widths": [
+      2
+    ],
+    "metadata": []
+  },
+  "relations": {
+    "unique_pairs": 60,
+    "missing_endpoints": []
+  },
+  "total_vertices": 719
+}

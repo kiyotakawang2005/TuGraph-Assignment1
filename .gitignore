@@ -1,0 +1,15 @@
+.secrets/
+*.vhdx
+*.vhd
+*.exe
+*.msi
+*.tar
+*.zip
+.venv/
+__pycache__/
+*.token
+*.pem
+logs/wsl-install.txt
+logs/wsl-msi.txt
+logs/docker-install.txt
+PROGRESS.md
