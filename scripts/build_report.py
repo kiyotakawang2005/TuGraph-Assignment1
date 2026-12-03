@@ -14,6 +14,13 @@ names=['05-person-schema','06-movie-schema','07-produce-schema','08-temp-check',
 (root/'scripts'/'queries.cypher').write_text('// 在 assignment1 图逐条执行；先确认临时ID查询返回0，才执行CREATE。\n\n'+'\n\n'.join('// '+n+'\n'+query(n)+';' for n in names),encoding='utf-8')
 report='''# TuGraph 图数据库实验报告
 
+| 项目 | 信息 |
+| --- | --- |
+| 姓名 | 王永奇 |
+| 学校 | 中央财经大学 |
+| 班级 | 数据科学与大数据技术 23 级 |
+| 作业 | 专业综合实践 · 作业一（TuGraph 图数据库实验） |
+
 实验日期：2026年10月30日。环境为本机 Windows 11 家庭版中文版，Build 26200；采用 Docker Desktop + WSL 2，在本机完成部署、导入及浏览器查询。
 
 ## 一、安装部署与登录（对应第1项）
